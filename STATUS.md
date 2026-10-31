@@ -1,6 +1,6 @@
 # Race Drivin' hardware project: status
 
-Last updated 2026-10-30. Donnie Barnes (djb-rh on GitHub). This page is kept in the racedrivin-tools repository and regenerated in forum formats from one source; the newest copy is always at https://github.com/djb-rh/racedrivin-tools/blob/main/STATUS.md (BBCode: STATUS.bbcode, HTML: STATUS.html, same folder).
+Last updated 2026-10-31. Donnie Barnes (djb-rh on GitHub). This page is kept in the racedrivin-tools repository and regenerated in forum formats from one source; the newest copy is always at https://github.com/djb-rh/racedrivin-tools/blob/main/STATUS.md (BBCode: STATUS.bbcode, HTML: STATUS.html, same folder).
 
 ## What this is
 
@@ -10,13 +10,39 @@ Everything is a patcher or a tool. The repositories contain no ROM data; each to
 
 ## Where to find the published work
 
+### GitHub (all djb-rh)
+
 - **racedrivin-tools** (the hardware-ready tools, start here): https://github.com/djb-rh/racedrivin-tools. Slapstic removal, compact + Stock Car, pod stream on Serial B, ROM stack lane images, bench notes for the MultiSync board, build guides for every Panorama board, linked-play notes. Plain Python 3, no packages to install; the README walks non-programmers through it.
-- **rdp-fullscreen** (track tools and research notes): https://github.com/djb-rh/rdp-fullscreen. The DSK track compiler and library, the browser track editor, the east-loop speed-track mod, the artwork and 3D mesh tools, MAME Lua scripts, and NOTES.md with every ROM-format finding in date order.
+  - Bench notes for the MultiSync A046901 board: https://github.com/djb-rh/racedrivin-tools/blob/main/docs/multisync-a046901.md
+  - Slapstic removal, the method: https://github.com/djb-rh/racedrivin-tools/blob/main/docs/slapfree.md
+  - Compact + Stock Car: https://github.com/djb-rh/racedrivin-tools/blob/main/docs/stockcar.md
+  - Pod stream on Serial B: https://github.com/djb-rh/racedrivin-tools/blob/main/docs/pod-stream-serial-b.md
+  - Linked play, two MAME instances racing: https://github.com/djb-rh/racedrivin-tools/blob/main/docs/linked-play-in-mame.md
+  - Panorama build guides (every EPROM per board): https://github.com/djb-rh/racedrivin-tools/tree/main/build-guides
+- **rdp-fullscreen** (track tools and research notes): https://github.com/djb-rh/rdp-fullscreen. The DSK track compiler and library, the browser track editor, the east-loop speed-track mod, the artwork and 3D mesh tools, MAME Lua scripts, and NOTES.md with every ROM-format finding in date order: https://github.com/djb-rh/rdp-fullscreen/blob/main/NOTES.md
 - **rdp-renderer** (open side-pod renderer): https://github.com/djb-rh/rdp-renderer. Swift package plus Mac viewer and iOS app that draw the Panorama's pod view from the cabinet's 38400-baud link. MIT licence.
-- **Arcade-RaceDrivin_MiSTer** (the FPGA core): https://github.com/djb-rh/Arcade-RaceDrivin_MiSTer. First cockpit release 2026-10-27 (RBF and MRAs in releases/), the DSP32C core, the whole-core simulation harness, and the cabinet interface board plan in docs/.
-- **t48-for-tab5** (the programmer all of this was burned with): https://github.com/djb-rh/t48-for-tab5. A stand-alone EPROM/flash programmer built from an M5Stack Tab5 and an XGecu T48, with a Wi-Fi file manager, hex editor and One ROM support.
-- **USB-C cable end caps** (3D print): https://makerworld.com/en/models/3375604-usb-c-cable-end-caps. Cover the metal shells of cables left plugged into One ROMs on a live board.
-- Upstream work this builds on: Fulviuus' Hard Drivin' MiSTer core https://github.com/retrogarage/harddrivin-mister; Jed Margolin's Hard Drivin' pages, schematics and Y2K fix https://www.jmargolin.com; MAME's harddriv driver, the behavioural reference for all of it.
+- **Arcade-RaceDrivin_MiSTer** (the FPGA core): https://github.com/djb-rh/Arcade-RaceDrivin_MiSTer.
+  - Releases (RBF and MRAs): https://github.com/djb-rh/Arcade-RaceDrivin_MiSTer/tree/main/releases
+  - Project plan and roadmap: https://github.com/djb-rh/Arcade-RaceDrivin_MiSTer/blob/main/PLAN.md
+  - Cabinet interface board plan: https://github.com/djb-rh/Arcade-RaceDrivin_MiSTer/blob/main/docs/io-board-plan.md
+  - Cabinet I/O protocol: https://github.com/djb-rh/Arcade-RaceDrivin_MiSTer/blob/main/docs/cabinet-io.md
+  - The DSP32C core: https://github.com/djb-rh/Arcade-RaceDrivin_MiSTer/blob/main/docs/dsp32c.md
+  - Whole-core simulation: https://github.com/djb-rh/Arcade-RaceDrivin_MiSTer/blob/main/docs/simulation.md
+- **t48-for-tab5** (the programmer all of this was burned with): https://github.com/djb-rh/t48-for-tab5. A stand-alone EPROM/flash programmer built from an M5Stack Tab5 and an XGecu T48, with a Wi-Fi file manager, hex editor and One ROM support. Web installer, no toolchain needed: https://djb-rh.github.io/t48-for-tab5/ ; releases: https://github.com/djb-rh/t48-for-tab5/releases/latest
+- Not yet published, waiting on hardware tests: the ROM stack adapter board, the slapstic tap board, and the SMD HD/RD-to-VGA board (see below).
+
+### 3D prints (MakerWorld)
+
+- **USB-C cable end caps**: https://makerworld.com/en/models/3375604-usb-c-cable-end-caps. Cover the metal shells of cables left plugged into One ROMs on a live board.
+- **M5Stack Tab5 keyboard and battery base**: https://makerworld.com/en/models/3400348-m5stack-tab5-keyboard-battery-base. The stand that turns the Tab5 and its keyboard into the T48 programmer station.
+
+### Upstream work this builds on
+
+- Fulviuus' Hard Drivin' MiSTer core, which supplied the TMS34010, the memory fabric, the video path and the MiSTer integration: https://github.com/retrogarage/harddrivin-mister
+- Jed Margolin's Hard Drivin' and Race Drivin' pages: schematics for the ADSP, DSK, motor amp and link boards plus his HD/RD-to-VGA adapter https://www.jmargolin.com/schem/schems.htm ; the Race Drivin' Y2K fix https://www.jmargolin.com/rdy2k/rdy2k.htm
+- One ROM, the USB-C-programmable EPROM replacement that the ROM stack adapter also accepts: https://github.com/piersfinlayson/one-rom
+- MAME's harddriv driver, the behavioural reference for all of it: https://github.com/mamedev/mame/blob/master/src/mame/atari/harddriv.cpp
+- MiSTer FPGA: https://github.com/MiSTer-devel/Wiki_MiSTer/wiki
 
 ## Done
 
@@ -62,8 +88,8 @@ Everything is a patcher or a tool. The repositories contain no ROM data; each to
 - **Wireless serial bridge.** One ESP32 with a single MAX3232 covers both Serial A and Serial B (two drivers, two receivers); designed on paper, not built. Also the transport for the pod stream to an iPad running the renderer.
 - **Renderer.** One-pixel road-piece seams, the pod's 14 to 19 frame draw lag (matters only for offline diffs), a real iPad on Wi-Fi, then an enhanced mode (depth buffer, wider views, replacement meshes that keep the original mesh as collision truth).
 - **Track editor.** Drive an editor-built set on hardware; an import path for real circuits (the hand-fitted Virginia International Raceway attempt is parked in favour of that).
-- **HD/RD to VGA sync board.** Jed Margolin's hdvgad2 redrawn as an SMD board for JLCPCB assembly; files done, not ordered, the slide-switch direction to be confirmed on the first board.
-- **Slapstic tap board.** A plug-in ROM pass-through with a two-pin header so the slapstic-free mod needs no soldered jumpers; two variants designed, not ordered.
+- **HD/RD to VGA sync board.** Jed Margolin's hdvgad2 redrawn as an SMD board, JLCPCB-assembled. Ordered 2026-10, awaiting delivery; the slide-switch direction gets confirmed on the first board, then the files get published.
+- **Slapstic tap board.** A plug-in ROM pass-through with a two-pin header so the slapstic-free mod needs no soldered jumpers; two variants (header at either end of the ROM). Ordered 2026-10, awaiting delivery; published once one has run on a board.
 
 ## Future ideas
 
