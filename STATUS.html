@@ -1,6 +1,6 @@
 <h1>Race Drivin&#x27; hardware project: status</h1>
 
-<p>Last updated 2026-10-31. Donnie Barnes (djb-rh on GitHub). This page is kept in the racedrivin-tools repository and regenerated in forum formats from one source; the newest copy is always at <a href="https://github.com/djb-rh/racedrivin-tools/blob/main/STATUS.md">https://github.com/djb-rh/racedrivin-tools/blob/main/STATUS.md</a> (BBCode: STATUS.bbcode, HTML: STATUS.html, same folder).</p>
+<p>Last updated 2026-11-08. Donnie Barnes (djb-rh on GitHub). This page is kept in the racedrivin-tools repository and regenerated in forum formats from one source; the newest copy is always at <a href="https://github.com/djb-rh/racedrivin-tools/blob/main/STATUS.md">https://github.com/djb-rh/racedrivin-tools/blob/main/STATUS.md</a> (BBCode: STATUS.bbcode, HTML: STATUS.html, same folder).</p>
 
 <h2>What this is</h2>
 
@@ -96,6 +96,7 @@
 <h3>Supporting hardware</h3>
 
 <ul>
+<li><b>HD/RD to VGA sync board.</b> Jed Margolin&#x27;s hdvgad2 Rev 1 sync separator with adjustable H and V delay, redrawn as a 60 x 46 mm SMD board that JLCPCB assembles; the circuit is his, unchanged apart from a corrected capacitor value and a single keyed 10-pin MTA-100 header for the cabinet wires. Boards back and working on hardware 2026-11-07. Files to be published.</li>
 <li><b>T48 for Tab5</b> programmer, public since 2026-10 with One ROM support.</li>
 <li><b>USB-C cable end caps</b>, printed in TPU and published on Makerworld.</li>
 </ul>
@@ -111,7 +112,6 @@
 <li><b>Wireless serial bridge.</b> One ESP32 with a single MAX3232 covers both Serial A and Serial B (two drivers, two receivers); designed on paper, not built. Also the transport for the pod stream to an iPad running the renderer.</li>
 <li><b>Renderer.</b> One-pixel road-piece seams, the pod&#x27;s 14 to 19 frame draw lag (matters only for offline diffs), a real iPad on Wi-Fi, then an enhanced mode (depth buffer, wider views, replacement meshes that keep the original mesh as collision truth).</li>
 <li><b>Track editor.</b> Drive an editor-built set on hardware; an import path for real circuits (the hand-fitted Virginia International Raceway attempt is parked in favour of that).</li>
-<li><b>HD/RD to VGA sync board.</b> Jed Margolin&#x27;s hdvgad2 redrawn as an SMD board, JLCPCB-assembled. Ordered 2026-10, awaiting delivery; the slide-switch direction gets confirmed on the first board, then the files get published.</li>
 <li><b>Slapstic tap board.</b> A plug-in ROM pass-through with a two-pin header so the slapstic-free mod needs no soldered jumpers; two variants (header at either end of the ROM). Ordered 2026-10, awaiting delivery; published once one has run on a board.</li>
 </ul>
 
