@@ -29,6 +29,13 @@ nothing else, so no traces need cutting and the change is reversible.
 The bit order is not arbitrary. Bank n lives at ROM offset n * 0x8000, so A14
 must come from AB15 and A15 from AB16. Swap them and the game will not boot.
 
+**Without soldering.** The [slapstic tap board](https://github.com/djb-rh/slaptap)
+does the same job with no jumpers on the game board: it plugs in under any one
+program ROM from R to X and brings AB16 and AB15 out to a two-pin header, and two
+wires run from there into the empty slapstic socket (AB16 to pin 9, AB15 to pin 10).
+Those two socket pins are the same nets the four jumpers reach, so one board and
+two wires cover both end ROMs. The ROM change below is the same either way.
+
 ## 2. The ROM change
 
     python3 slapfree.py racedriv.zip
