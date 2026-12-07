@@ -1,6 +1,6 @@
 # Race Drivin' hardware project: status
 
-Last updated 2026-11-08. Donnie Barnes (djb-rh on GitHub). This page is kept in the racedrivin-tools repository and regenerated in forum formats from one source; the newest copy is always at https://github.com/djb-rh/racedrivin-tools/blob/main/STATUS.md (BBCode: STATUS.bbcode, HTML: STATUS.html, same folder).
+Last updated 2026-12-07. Donnie Barnes (djb-rh on GitHub). This page is kept in the racedrivin-tools repository and regenerated in forum formats from one source; the newest copy is always at https://github.com/djb-rh/racedrivin-tools/blob/main/STATUS.md (BBCode: STATUS.bbcode, HTML: STATUS.html, same folder).
 
 ## What this is
 
@@ -29,7 +29,8 @@ Everything is a patcher or a tool. The repositories contain no ROM data; each to
   - The DSP32C core: https://github.com/djb-rh/Arcade-RaceDrivin_MiSTer/blob/main/docs/dsp32c.md
   - Whole-core simulation: https://github.com/djb-rh/Arcade-RaceDrivin_MiSTer/blob/main/docs/simulation.md
 - **t48-for-tab5** (the programmer all of this was burned with): https://github.com/djb-rh/t48-for-tab5. A stand-alone EPROM/flash programmer built from an M5Stack Tab5 and an XGecu T48, with a Wi-Fi file manager, hex editor and One ROM support. Web installer, no toolchain needed: https://djb-rh.github.io/t48-for-tab5/ ; releases: https://github.com/djb-rh/t48-for-tab5/releases/latest
-- Not yet published, waiting on hardware tests: the ROM stack adapter board, the slapstic tap board, and the SMD HD/RD-to-VGA board (see below).
+- **slaptap** (the slapstic tap board): https://github.com/djb-rh/slaptap. A plug-in ROM pass-through with a two-pin header, so the slapstic-free mod needs no soldering on the game board. KiCad files and gerbers for both variants, the wiring (two wires, one board per game board), the parts list, and a laser-cut stencil with a printed frame for reflowing the socket. GPL-3.0.
+- Not yet published, waiting on hardware tests: the ROM stack adapter board and the SMD HD/RD-to-VGA board (see below).
 
 ### 3D prints (MakerWorld)
 
@@ -89,7 +90,7 @@ Everything is a patcher or a tool. The repositories contain no ROM data; each to
 - **Wireless serial bridge.** One ESP32 with a single MAX3232 covers both Serial A and Serial B (two drivers, two receivers); designed on paper, not built. Also the transport for the pod stream to an iPad running the renderer.
 - **Renderer.** One-pixel road-piece seams, the pod's 14 to 19 frame draw lag (matters only for offline diffs), a real iPad on Wi-Fi, then an enhanced mode (depth buffer, wider views, replacement meshes that keep the original mesh as collision truth).
 - **Track editor.** Drive an editor-built set on hardware; an import path for real circuits (the hand-fitted Virginia International Raceway attempt is parked in favour of that).
-- **Slapstic tap board.** A plug-in ROM pass-through with a two-pin header so the slapstic-free mod needs no soldered jumpers; two variants (header at either end of the ROM). Ordered 2026-10, awaiting delivery; published once one has run on a board.
+- **Slapstic tap board.** A plug-in ROM pass-through with a two-pin header so the slapstic-free mod needs no soldered jumpers; two variants (header at either end of the ROM). It goes under any one program ROM from R to X, and two wires run to pins 9 and 10 of the empty slapstic socket; one board per game board, three for a Panorama. Boards in hand and assembled 2026-11, and the files and wiring guide are published: https://github.com/djb-rh/slaptap. Still to do: confirm one running in a game board, and the first oven run with the pin-in-paste stencil.
 
 ## Future ideas
 
